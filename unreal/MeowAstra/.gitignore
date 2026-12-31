@@ -1,0 +1,12 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.xcworkspace/
+*.xcodeproj/
+
+# Rebuilt by cat.sh, too large to store on every change
+Content/Stripes/Cat*.uasset
+# His toy, rebuilt by toy.sh
+Content/Stripes/Toy*.uasset

@@ -1,0 +1,13 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "5.9",
+    "Category": "Games",
+    "Description": "Meow Astra | Stripes",
+    "Modules": [{"Name": "MeowAstra", "Type": "Runtime", "LoadingPhase": "Default"}],
+    "Plugins": [
+        {"Name": "HairStrands", "Enabled": true},
+        {"Name": "AlembicHairImporter", "Enabled": true},
+        {"Name": "PythonScriptPlugin", "Enabled": true, "TargetAllowList": ["Editor"]},
+        {"Name": "EditorScriptingUtilities", "Enabled": true, "TargetAllowList": ["Editor"]}
+    ]
+}

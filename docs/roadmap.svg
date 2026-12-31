@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="710" viewBox="0 0 1120 710" role="img" aria-labelledby="title desc">
+  <title id="title">Stripes — product roadmap</title>
+  <desc id="desc">Stripes is playable in Unreal. Stage 03, his likeness and coat, is in progress. Sound in stage 04 is not started. Expression, the first preview, movement and behavior have first versions. Refinement and final verification follow through stage 24.</desc>
+  <style>
+    text { font-family: 'Helvetica Neue', Arial, sans-serif; fill: #132b43; }
+    .heading { font-size: 34px; font-weight: 700; fill: white; letter-spacing: -0.7px; }
+    .meta { font-size: 18px; fill: #c7d7e8; }
+    .label { font-size: 15px; font-weight: 700; letter-spacing: 1.5px; fill: #50647a; }
+    .step { font-size: 21px; font-weight: 700; letter-spacing: -0.35px; }
+    .detail { font-size: 18px; fill: #40546a; }
+    .status { font-size: 16px; font-weight: 700; letter-spacing: 0.55px; fill: #546b82; }
+    .phase { font-size: 19px; font-weight: 700; }
+    .live { fill: #006b60; }
+    .target { fill: #2656ac; }
+    .rule { stroke: #d8e1eb; stroke-width: 1.5; }
+  </style>
+  <rect x="1" y="1" width="1118" height="708" rx="15" fill="#fff" stroke="#d8e1eb" stroke-width="2"/>
+  <path d="M16 0 H1104 Q1120 0 1120 16 V86 H0 V16 Q0 0 16 0" fill="#102941"/>
+  <g transform="translate(36 26)" fill="#51d6bc">
+    <rect width="23" height="8" rx="2"/><rect x="8" y="13" width="25" height="8" rx="2"/><rect x="18" y="26" width="19" height="8" rx="2"/>
+  </g>
+  <text class="heading" x="92" y="55">Stripes · Product roadmap</text>
+  <text class="meta" x="1084" y="51" text-anchor="end">Unreal Engine 5.9   •   24 stages   •   216 tasks</text>
+
+  <!-- Stage order, independent of elapsed time or effort. -->
+  <text class="label" x="36" y="128">PATH TO THE FIRST PLAYABLE BUILD</text>
+  <path d="M49 177 H910" stroke="#c1cede" stroke-width="3"/>
+  <path d="M49 177 H264" stroke="#008878" stroke-width="4"/>
+  <circle cx="49" cy="177" r="13" fill="#008878"/>
+  <path d="M43 177 l4 4 8 -9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="264" cy="177" r="21" fill="#d5f4ef"/>
+  <circle cx="264" cy="177" r="13" stroke="#008878" fill="white" stroke-width="3"/>
+  <circle cx="264" cy="177" r="7" fill="#008878"/>
+  <g fill="#fff" stroke="#8195ab" stroke-width="3">
+    <circle cx="479" cy="177" r="9"/><circle cx="694" cy="177" r="9" stroke="#008878"/>
+  </g>
+  <path d="M910 163 l14 14 -14 14 -14 -14 Z" fill="#fff" stroke="#3265c6" stroke-width="3"/>
+
+  <g transform="translate(36 0)">
+    <text class="status live" y="226">01–02  /  SAVED</text>
+    <text class="step" y="260">Roblox prototype</text>
+    <text class="detail" y="290">Standing model and</text>
+    <text class="detail" y="314">repeatable tests.</text>
+  </g>
+  <g transform="translate(251 0)">
+    <text class="status live" y="226">03  /  IN PROGRESS</text>
+    <text class="step" y="260">Likeness &amp; fur</text>
+    <text class="detail" y="290">Match facial features</text>
+    <text class="detail" y="314">and test fur in motion.</text>
+  </g>
+  <g transform="translate(466 0)">
+    <text class="status" y="226">04  /  NOT STARTED</text>
+    <text class="step" y="260">Meow animation</text>
+    <text class="detail" y="290">Sync jaw, lips and</text>
+    <text class="detail" y="314">tongue to each call.</text>
+  </g>
+  <g transform="translate(681 0)">
+    <text class="status live" y="226">05  /  FIRST VERSION</text>
+    <text class="step" y="260">Expression</text>
+    <text class="detail" y="290">Coordinate gaze,</text>
+    <text class="detail" y="314">ears and tail.</text>
+  </g>
+  <g transform="translate(896 0)">
+    <text class="status live" y="226">06  /  PLAYABLE</text>
+    <text class="step" y="260">Unreal preview</text>
+    <text class="detail" y="290">Runs now. Needs his</text>
+    <text class="detail" y="314">voice and a review.</text>
+  </g>
+
+  <rect x="36" y="346" width="1048" height="60" rx="7" fill="#edf3ff"/>
+  <text class="label target" x="55" y="382">PREVIEW CRITERIA</text>
+  <path d="M252 361 V391" stroke="#aec4ea" stroke-width="1.5"/>
+  <text class="detail" x="274" y="382">Test controls, camera, meows and reactions on two clean launches.</text>
+
+  <text class="label" x="36" y="454">STAGES</text>
+  <text class="label" x="167" y="454">AFTER THE PREVIEW</text>
+  <text class="label" x="475" y="454">EXPECTED RESULT</text>
+  <path class="rule" d="M36 470 H1084 M36 515 H1084 M36 560 H1084 M36 605 H1084 M36 650 H1084"/>
+  <g class="phase">
+    <text x="36" y="499">07–10</text><text x="167" y="499">Movement · started</text>
+    <text x="36" y="544">11–15</text><text x="167" y="544">Behavior &amp; play · started</text>
+    <text x="36" y="589">16–23</text><text x="167" y="589">Refinement</text>
+    <text x="36" y="634">24</text><text x="167" y="634">Final verification</text>
+  </g>
+  <g transform="translate(475 0)">
+    <text class="detail" y="499">Paws stay planted through turns, stops and landings.</text>
+    <text class="detail" y="544">Stripes can stalk, play, rest and groom in one build.</text>
+    <text class="detail" y="589">Close-ups show soft fur edges and natural paw contact.</text>
+    <text class="detail" y="634">One build passes the full action, device and stability tests.</text>
+  </g>
+  <text class="label" x="36" y="686">IN PARALLEL</text>
+  <text class="detail" x="167" y="686">A  /  Collect motion references</text>
+  <text class="detail" x="475" y="686">B  /  Review voice recordings</text>
+</svg>
